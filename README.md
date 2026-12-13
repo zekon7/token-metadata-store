@@ -8,4 +8,4 @@ The helper compiles the contract with solc and writes ABI and bytecode beside th
 
 URIs are stored in a mapping keyed by token id, with a compact id index for enumeration and batch reads. Ownership can be transferred or renounced by the current owner.
 
-Known ids can be read with knownTokenIds() and knownTokenCount().
+Known ids can be read with knownTokenIds() and knownTokenCount(). Call setURI(id, uri) from the owner account to write a new value.
